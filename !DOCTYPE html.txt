@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo de Função</title>
+  <script>
+    function comprar(produto) {
+      alert(`Você selecionou: ${produto}. Em breve, adicionaremos um carrinho de compras!`);
+    }
+  </script>
+</head>
+<body>
+  <h2>Loja de Exemplo</h2>
+
+  <button onclick="comprar('Urso de Pelúcia')">Comprar Urso de Pelúcia</button>
+  <button onclick="comprar('Coelho de Pelúcia')">Comprar Coelho de Pelúcia</button>
+</body>
+</html>
